@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "title": "DMFAS country map",
+  "index": "../map.html",
+  "container": "<div id=\"app-root-2026-dmfas-map\" class=\"app-root-2026-dmfas\">Loading DMFAS map…</div>",
+  "script_type": "module",
+  "js": [
+    "../js/2026-dmfas.map.min.js"
+  ],
+  "css": [
+    "../css/2026-dmfas.DmfasMap-wA6YzJuH.css",
+    "../css/2026-dmfas.theme-75zP6Zbx.css"
+  ],
+  "thumbnail": "img/thumbnail-map.jpg",
+  "version": "42"
+}

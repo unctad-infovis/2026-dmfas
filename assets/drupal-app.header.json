@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "title": "DMFAS header",
+  "index": "../header.html",
+  "container": "<div id=\"app-root-2026-dmfas-header\" class=\"app-root-2026-dmfas\">Loading DMFAS…</div>",
+  "script_type": "module",
+  "js": [
+    "../js/2026-dmfas.header.min.js"
+  ],
+  "css": [
+    "../css/2026-dmfas.Hero-CIUXYJs_.css",
+    "../css/2026-dmfas.HomeHero-B-GCiAy1.css",
+    "../css/2026-dmfas.PageHero-BV6STP6L.css",
+    "../css/2026-dmfas.theme-75zP6Zbx.css"
+  ],
+  "thumbnail": "img/thumbnail-header.jpg",
+  "version": "42"
+}
