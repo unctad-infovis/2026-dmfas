@@ -1,0 +1,922 @@
+{
+	"108": {
+		"n": "Burundi",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1987"
+			]
+		],
+		"r": false,
+		"iso2": "bi"
+	},
+	"116": {
+		"n": "Cambodia",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2007"
+			]
+		],
+		"r": false,
+		"iso2": "kh"
+	},
+	"140": {
+		"n": "Central African Republic",
+		"v": "DMFAS 6",
+		"t": "Reinstalled DMFAS in September 2025 and began rebuilding its debt records back to 2018.",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1995"
+			]
+		],
+		"r": false,
+		"iso2": "cf"
+	},
+	"148": {
+		"n": "Chad",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2000"
+			]
+		],
+		"r": false,
+		"iso2": "td"
+	},
+	"178": {
+		"n": "Congo",
+		"v": "DMFAS 6",
+		"t": "DMFAS 7 project signed in 2026.",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2003"
+			]
+		],
+		"r": false,
+		"iso2": "cg"
+	},
+	"180": {
+		"n": "Democratic Republic of the Congo",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2005"
+			]
+		],
+		"r": false,
+		"iso2": "cd"
+	},
+	"188": {
+		"n": "Costa Rica",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1988"
+			],
+			[
+				"Central bank",
+				"1988"
+			]
+		],
+		"r": false,
+		"iso2": "cr"
+	},
+	"214": {
+		"n": "Dominican Republic",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1996"
+			]
+		],
+		"r": false,
+		"iso2": "do"
+	},
+	"218": {
+		"n": "Ecuador",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1995"
+			],
+			[
+				"Central bank",
+				"1995"
+			]
+		],
+		"r": false,
+		"iso2": "ec"
+	},
+	"222": {
+		"n": "El Salvador",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1988"
+			]
+		],
+		"r": false,
+		"iso2": "sv"
+	},
+	"226": {
+		"n": "Equatorial Guinea",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2022"
+			]
+		],
+		"r": false,
+		"iso2": "gq"
+	},
+	"231": {
+		"n": "Ethiopia",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1988"
+			]
+		],
+		"r": false,
+		"iso2": "et"
+	},
+	"232": {
+		"n": "Eritrea",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2018"
+			]
+		],
+		"r": false,
+		"iso2": "er"
+	},
+	"262": {
+		"n": "Djibouti",
+		"v": "DMFAS 6",
+		"t": "DMFAS prepared the data for the medium-term debt strategy mission.",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1986"
+			]
+		],
+		"r": true,
+		"iso2": "dj"
+	},
+	"266": {
+		"n": "Gabon",
+		"v": "DMFAS 6",
+		"t": "DMFAS 7 project signed in 2026; installation planned between the end of 2026 and early 2027.",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2001"
+			]
+		],
+		"r": false,
+		"iso2": "ga"
+	},
+	"268": {
+		"n": "Georgia",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1998"
+			]
+		],
+		"r": false,
+		"iso2": "ge"
+	},
+	"275": {
+		"n": "State of Palestine",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2000"
+			]
+		],
+		"r": false,
+		"iso2": "ps"
+	},
+	"320": {
+		"n": "Guatemala",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1988"
+			]
+		],
+		"r": false,
+		"iso2": "gt"
+	},
+	"324": {
+		"n": "Guinea",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2021"
+			]
+		],
+		"r": false,
+		"iso2": "gn"
+	},
+	"340": {
+		"n": "Honduras",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1988"
+			],
+			[
+				"Central bank",
+				"1988"
+			],
+			[
+				"Supreme Court of Accounts",
+				"2008"
+			],
+			[
+				"National Electricity Company",
+				"2018"
+			]
+		],
+		"r": false,
+		"iso2": "hn"
+	},
+	"360": {
+		"n": "Indonesia",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1988"
+			],
+			[
+				"Central bank",
+				"2004"
+			]
+		],
+		"r": false,
+		"iso2": "id"
+	},
+	"364": {
+		"n": "Iran (Islamic Republic of)",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Central bank",
+				"1997"
+			]
+		],
+		"r": false,
+		"iso2": "ir"
+	},
+	"368": {
+		"n": "Iraq",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2005"
+			],
+			[
+				"Central bank",
+				"2005"
+			]
+		],
+		"r": false,
+		"iso2": "iq"
+	},
+	"384": {
+		"n": "Côte d’Ivoire",
+		"v": "DMFAS 6",
+		"t": "DMFAS 7 project signed in 2026; installation planned between the end of 2026 and early 2027.",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1998"
+			]
+		],
+		"r": false,
+		"iso2": "ci"
+	},
+	"400": {
+		"n": "Jordan",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1998"
+			]
+		],
+		"r": false,
+		"iso2": "jo"
+	},
+	"417": {
+		"n": "Kyrgyzstan",
+		"v": "DMFAS 6",
+		"t": "Historical debt data fully transformed for comprehensive recording and timely reporting.",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2021"
+			]
+		],
+		"r": false,
+		"iso2": "kg"
+	},
+	"418": {
+		"n": "Lao People’s Democratic Republic",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2011"
+			]
+		],
+		"r": false,
+		"iso2": "la"
+	},
+	"422": {
+		"n": "Lebanon",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1993"
+			],
+			[
+				"Central bank",
+				"1993"
+			],
+			[
+				"Council for Development and Reconstruction",
+				"1993"
+			]
+		],
+		"r": false,
+		"iso2": "lb"
+	},
+	"450": {
+		"n": "Madagascar",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2001"
+			],
+			[
+				"Central bank",
+				"2001"
+			]
+		],
+		"r": false,
+		"iso2": "mg"
+	},
+	"478": {
+		"n": "Mauritania",
+		"v": "DMFAS 7",
+		"t": "Installed DMFAS 7 in 2026, the first country to use the new system in French.",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1995"
+			]
+		],
+		"r": false,
+		"iso2": "mr"
+	},
+	"496": {
+		"n": "Mongolia",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2001"
+			]
+		],
+		"r": false,
+		"iso2": "mn"
+	},
+	"498": {
+		"n": "Republic of Moldova",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1997"
+			],
+			[
+				"Central bank",
+				"1997"
+			]
+		],
+		"r": false,
+		"iso2": "md"
+	},
+	"558": {
+		"n": "Nicaragua",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1997"
+			],
+			[
+				"Central bank",
+				"1988"
+			]
+		],
+		"r": false,
+		"iso2": "ni"
+	},
+	"562": {
+		"n": "Niger",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2024"
+			]
+		],
+		"r": false,
+		"iso2": "ne"
+	},
+	"586": {
+		"n": "Pakistan",
+		"v": "DMFAS 6",
+		"t": "Building an interface between DMFAS and its integrated financial management system.",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1985"
+			]
+		],
+		"r": false,
+		"iso2": "pk"
+	},
+	"591": {
+		"n": "Panama",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1997"
+			]
+		],
+		"r": false,
+		"iso2": "pa"
+	},
+	"600": {
+		"n": "Paraguay",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1996"
+			],
+			[
+				"Central bank",
+				"1996"
+			]
+		],
+		"r": false,
+		"iso2": "py"
+	},
+	"608": {
+		"n": "Philippines",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1987"
+			],
+			[
+				"Central bank",
+				"2008"
+			]
+		],
+		"r": false,
+		"iso2": "ph"
+	},
+	"624": {
+		"n": "Guinea-Bissau",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1997"
+			]
+		],
+		"r": false,
+		"iso2": "gw"
+	},
+	"642": {
+		"n": "Romania",
+		"v": "DMFAS 5.3",
+		"t": "",
+		"i": [
+			[
+				"Central bank",
+				"1993"
+			]
+		],
+		"r": false,
+		"iso2": "ro"
+	},
+	"646": {
+		"n": "Rwanda",
+		"v": "DMFAS 7",
+		"t": "Installed DMFAS 7 in 2025. Its debt office reports a more intuitive interface and simpler reporting.",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1990"
+			]
+		],
+		"r": false,
+		"iso2": "rw"
+	},
+	"686": {
+		"n": "Senegal",
+		"v": "DMFAS 7 project signed",
+		"t": "DMFAS 7 project signed in 2026 with the Ministry of Finance; installation planned for early 2027.",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2026"
+			]
+		],
+		"r": false,
+		"iso2": "sn"
+	},
+	"704": {
+		"n": "Viet Nam",
+		"v": "DMFAS 5.3",
+		"t": "Moving straight from DMFAS 5.3 to DMFAS 7. Data conversion began in May 2026, and installation is planned before the end of 2026.",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1996"
+			]
+		],
+		"r": false,
+		"iso2": "vn"
+	},
+	"716": {
+		"n": "Zimbabwe",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Central bank",
+				"1986"
+			],
+			[
+				"Ministry of Finance",
+				"1986"
+			]
+		],
+		"r": false,
+		"iso2": "zw"
+	},
+	"728": {
+		"n": "South Sudan",
+		"v": "DMFAS 7",
+		"t": "Moved from Excel to DMFAS 7 in September 2025, the second country in the world to install the new generation system.",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2025"
+			]
+		],
+		"r": false,
+		"iso2": "ss"
+	},
+	"729": {
+		"n": "Sudan",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Central bank",
+				"1998"
+			]
+		],
+		"r": false,
+		"iso2": "sd"
+	},
+	"760": {
+		"n": "Syrian Arab Republic",
+		"v": "DMFAS 5.3",
+		"t": "",
+		"i": [
+			[
+				"Central bank",
+				"2001"
+			]
+		],
+		"r": false,
+		"iso2": "sy"
+	},
+	"762": {
+		"n": "Tajikistan",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2020"
+			]
+		],
+		"r": false,
+		"iso2": "tj"
+	},
+	"768": {
+		"n": "Togo",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1984"
+			]
+		],
+		"r": false,
+		"iso2": "tg"
+	},
+	"800": {
+		"n": "Uganda",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1985"
+			],
+			[
+				"Central bank",
+				"1985"
+			]
+		],
+		"r": false,
+		"iso2": "ug"
+	},
+	"818": {
+		"n": "Egypt",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2008"
+			],
+			[
+				"Central bank",
+				"1986"
+			]
+		],
+		"r": false,
+		"iso2": "eg"
+	},
+	"854": {
+		"n": "Burkina Faso",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1997"
+			]
+		],
+		"r": false,
+		"iso2": "bf"
+	},
+	"860": {
+		"n": "Uzbekistan",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2016"
+			]
+		],
+		"r": false,
+		"iso2": "uz"
+	},
+	"862": {
+		"n": "Venezuela (Bolivarian Republic of)",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1998"
+			]
+		],
+		"r": false,
+		"iso2": "ve"
+	},
+	"887": {
+		"n": "Yemen",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Central bank",
+				"1999"
+			]
+		],
+		"r": false,
+		"iso2": "ye"
+	},
+	"894": {
+		"n": "Zambia",
+		"v": "DMFAS 7",
+		"t": "First country to install DMFAS 7, in 2025. It records state-owned enterprise debt in the new system. The Bank of Zambia signed its own DMFAS 7 project in 2026.",
+		"i": [
+			[
+				"Central bank",
+				"1986"
+			],
+			[
+				"Ministry of Finance",
+				"1986"
+			]
+		],
+		"r": false,
+		"iso2": "zm"
+	},
+	"008": {
+		"n": "Albania",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1998"
+			]
+		],
+		"r": false,
+		"iso2": "al"
+	},
+	"012": {
+		"n": "Algeria",
+		"v": "DMFAS 5.3",
+		"t": "",
+		"i": [
+			[
+				"Central bank",
+				"2005"
+			]
+		],
+		"r": false,
+		"iso2": "dz"
+	},
+	"024": {
+		"n": "Angola",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Central bank",
+				"1999"
+			],
+			[
+				"Ministry of Finance",
+				"2015"
+			]
+		],
+		"r": false,
+		"iso2": "ao"
+	},
+	"032": {
+		"n": "Argentina",
+		"v": "DMFAS 6",
+		"t": "The Province of Río Negro signed a DMFAS 7 project in 2026, the first in Spanish.",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1993"
+			],
+			[
+				"Province of Río Negro",
+				"2000"
+			]
+		],
+		"r": false,
+		"iso2": "ar"
+	},
+	"051": {
+		"n": "Armenia",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2011"
+			]
+		],
+		"r": false,
+		"iso2": "am"
+	},
+	"031": {
+		"n": "Azerbaijan",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"2020"
+			]
+		],
+		"r": false,
+		"iso2": "az"
+	},
+	"050": {
+		"n": "Bangladesh",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1992"
+			],
+			[
+				"Central bank",
+				"2002"
+			]
+		],
+		"r": false,
+		"iso2": "bd"
+	},
+	"068": {
+		"n": "Bolivia (Plurinational State of)",
+		"v": "DMFAS 6",
+		"t": "",
+		"i": [
+			[
+				"Ministry of Finance",
+				"1994"
+			],
+			[
+				"Central bank",
+				"1994"
+			]
+		],
+		"r": false,
+		"iso2": "bo"
+	}
+}

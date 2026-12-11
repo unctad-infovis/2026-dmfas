@@ -1,0 +1,2 @@
+import{o as s}from"./2026-dmfas.vendor-DhAHu0Rf.js";import{n as a}from"./2026-dmfas.constants-DobDo1m7.js";import{t as o}from"./2026-dmfas.asset-BaBQw-ai.js";var t=s();function r({position:s,label:r}){const e={backgroundImage:`url(${o(a)})`,backgroundPosition:s};return r?(0,t.jsx)("div",{className:"photo",style:e,role:"img","aria-label":r}):(0,t.jsx)("div",{"aria-hidden":"true",className:"photo",style:e})}export{r as t};
+//# sourceMappingURL=2026-dmfas.Hero-CKzqmpnS.js.map

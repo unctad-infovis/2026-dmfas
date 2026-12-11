@@ -1,0 +1,111 @@
+.app-root-2026-dmfas {
+  .country-profile[hidden] {
+    display: none;
+  }
+  .country-profile {
+    .profile-section .block-content {
+      color: #111;
+      font-size: var(--un-font-size-xs);
+      line-height: 1.65;
+      padding: 0;
+      > p {
+        margin: 0 0 18px;
+      }
+    }
+    a:not(.sbtn) {
+      color: var(--un-color-blue-text-dark);
+    }
+  }
+  .app {
+    .country-profile {
+      background: #fff;
+      border: 1px solid #d9e5ed;
+      border-radius: 12px;
+      margin: 0;
+      overflow: visible;
+      /* Country profiles: consolidated introduction and one country dashboard container. */
+
+      .country-debt-chart {
+        margin: 0;
+      }
+      .country-coverage {
+        font-size: 15px;
+        th,
+        td {
+          padding: 12px 10px;
+        }
+      }
+      .dmfas-timeline > .dmfas-timeline-item {
+        gap: 0 14px;
+        grid-template-columns: 85px 12px minmax(0, 1fr);
+        @media (max-width: 600px) {
+          gap: 0 10px;
+          grid-template-columns: 65px 10px minmax(0, 1fr);
+        }
+      }
+      .dmfas-timeline-item:not(:last-child)::after {
+        left: 104px;
+        @media (max-width: 600px) {
+          left: 80px;
+        }
+      }
+    }
+    .profile-reader {
+      padding: 0 32px 32px;
+      .profile-section {
+        background: transparent;
+        border: 0;
+        border-radius: 0;
+        margin: 0 0 32px;
+        min-width: 0;
+        padding: 0;
+      }
+      .block-content {
+        max-width: none;
+      }
+      .country-table-wrap {
+        overflow-x: auto;
+      }
+      table {
+        width: 100%;
+      }
+      @media (max-width: 700px) {
+        padding: 0 20px 24px;
+      }
+      /* Profile sections share one heading style; chart content retains its existing design. */
+      .profile-section-title {
+        color: #003a6e;
+        padding: 0;
+        &::before {
+          content: none;
+          display: none;
+        }
+      }
+      .chart_header {
+        margin: 0;
+      }
+      .profile-section:last-child,
+      .block-content > :last-child {
+        margin-bottom: 0;
+      }
+      figure.quote--bar {
+        margin: 0;
+        min-width: 0;
+        blockquote {
+          margin: 0;
+          padding: 0 0 0 24px;
+          &::before {
+            background: var(--un-color-red);
+            bottom: 0;
+            height: auto;
+            top: 0;
+            width: 4px;
+          }
+          .quote {
+            font-size: var(--un-font-size-normal);
+          }
+        }
+      }
+    }
+  }
+}

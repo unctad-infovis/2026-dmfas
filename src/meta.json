@@ -1,0 +1,13 @@
+{
+  "show_site_header": true,
+  "pages": [
+    {
+      "key": "home",
+      "title": "DMFAS: Debt Management and Financial Analysis System"
+    },
+    {
+      "key": "country-profiles",
+      "title": "DMFAS Country profiles"
+    }
+  ]
+}

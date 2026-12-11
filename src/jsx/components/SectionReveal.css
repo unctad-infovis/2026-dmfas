@@ -1,0 +1,35 @@
+.app-root-2026-dmfas {
+  [data-scroll-reveal] {
+    @media (prefers-reduced-motion: no-preference) {
+      transition:
+        opacity 0.45s ease,
+        transform 0.45s ease;
+    }
+    &:focus-within {
+      @media (prefers-reduced-motion: no-preference) {
+        opacity: 1;
+        transform: none;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+  [data-scroll-reveal].reveal-wait {
+    @media (prefers-reduced-motion: no-preference) {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+  }
+  /* Print must override the hidden state without waiting for a React render. */
+  .app [data-scroll-reveal],
+  .app [data-scroll-reveal].reveal-wait {
+    @media print {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+}

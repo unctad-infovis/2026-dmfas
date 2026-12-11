@@ -1,0 +1,117 @@
+.app-root-2026-dmfas {
+  .tagline {
+    font-size: clamp(1.6rem, 3vw, 2.35rem);
+    font-weight: var(--un-font-weight-boldest);
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+    margin-top: 36px;
+    max-width: 760px;
+  }
+  .hero-actions {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+    .sbtn {
+      font-size: 0.9rem;
+      margin-top: 0;
+      padding: 12px 22px;
+      @media (max-width: 767px) {
+        font-size: 0.8rem;
+      }
+    }
+  }
+  .hero-dmfas {
+    align-items: center;
+    display: flex;
+    font-size: 26px;
+    gap: 14px;
+    margin: 0 0 22px;
+  }
+  .app {
+    [data-page='home'] {
+      /* One accent line spans the full title and DMFAS acronym. */
+      .hero-title-group {
+        border-left: 7px solid var(--un-color-red);
+        margin: 0 0 25px;
+        max-width: 850px;
+        padding-left: 18px;
+        h1 {
+          border: 0;
+          margin: 0 0 14px;
+          max-width: none;
+          padding-left: 0;
+        }
+        .hero-dmfas {
+          border: 0;
+          margin: 0;
+          padding: 0;
+        }
+        @media (max-width: 550px) {
+          padding-left: 14px;
+        }
+      }
+      /* Equal breathing room around the tagline; compact spacing on small screens. */
+      .hero .hero-title-group {
+        margin-bottom: 0;
+      }
+    }
+    /* Match debt hub's Subscribe hero link. */
+    .hero-actions .hero-subscribe {
+      align-self: center;
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      color: #fff;
+      display: inline-block;
+      font-size: var(--un-font-size-normal);
+      font-weight: var(--un-font-weight-bold);
+      line-height: var(--un-line-height-normal);
+      margin: 0;
+      padding: 0;
+      position: relative;
+      text-decoration: underline;
+      text-shadow: 0 1px 3px rgba(0, 20, 40, 0.6);
+      &:hover {
+        background: transparent;
+        color: #fff;
+        text-decoration: none;
+      }
+    }
+    /* Explicitly retain the mockup h1 bold weight when embedded in Drupal. */
+    #dmfas-h1 {
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: var(--un-font-weight-bolder);
+      line-height: 1.08;
+    }
+    .hero {
+      .hero-title-group + .tagline {
+        margin-bottom: clamp(28px, 3vw, 40px);
+        margin-top: clamp(28px, 3vw, 40px);
+      }
+      .hero-actions {
+        margin-top: 0;
+        .sbtn {
+          font-size: 0.9rem;
+          font-weight: var(--un-font-weight-bolder);
+          line-height: 1.6;
+          @media (max-width: 767px) {
+            font-size: 0.8rem;
+          }
+        }
+      }
+      .tagline {
+        font-size: clamp(1.6rem, 3vw, 2.35rem);
+        font-weight: var(--un-font-weight-boldest);
+        letter-spacing: -0.01em;
+        line-height: 1.15;
+      }
+      .hero-dmfas b {
+        font-size: 26px;
+        font-weight: var(--un-font-weight-bolder);
+        line-height: 1.6;
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+/* Shared direct contact invitation: crosshead and visible contact details. */
+.app-root-2026-dmfas .app .dmfas-contact-prompt {
+  margin: 20px 0;
+  min-width: 0;
+  > a {
+    display: inline-block;
+    font-size: var(--un-font-size-normal);
+    font-weight: var(--un-font-weight-normal);
+    margin-top: 7px;
+    text-decoration: underline;
+  }
+  /* Contact headings use the page font; reverse the heading on the blue support panel. */
+  > strong {
+    color: var(--un-color-blue-text-dark);
+    display: block;
+    font-family: inherit;
+    font-size: var(--un-font-size-normal);
+    font-style: normal;
+    font-weight: var(--un-font-weight-bolder);
+    letter-spacing: normal;
+    line-height: 1.4;
+  }
+}

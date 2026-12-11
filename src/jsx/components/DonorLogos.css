@@ -1,0 +1,81 @@
+.app-root-2026-dmfas .app {
+  .donor-logo-grid {
+    display: grid;
+    gap: 10px;
+    list-style: none;
+    margin: 16px 0;
+    padding: 0;
+    li {
+      align-items: center;
+      background: #fff;
+      border: 1px solid #dbe6ee;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin: 0;
+      padding: 10px 8px;
+      text-align: center;
+    }
+    img {
+      object-fit: contain;
+      width: 100%;
+    }
+    span {
+      color: var(--un-color-blue-darkest);
+      font-size: 0.78rem;
+      font-weight: var(--un-font-weight-bolder);
+      line-height: var(--un-line-height-small);
+    }
+  }
+  [data-page='home'] .donor-logo-grid {
+    gap: 22px;
+    margin: 28px 0 22px;
+    li {
+      border: 0;
+      gap: 10px;
+      padding: 0;
+    }
+    span {
+      color: var(--un-color-grey-text);
+      font-weight: var(--un-font-weight-bold);
+    }
+  }
+  #dmfas-support {
+    .donor-logo-grid {
+      align-items: start;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      @media (max-width: 1000px) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    .donor-logo-frame {
+      align-items: center;
+      display: flex;
+      gap: 12px;
+      height: 88px;
+      justify-content: center;
+      width: 100%;
+      picture {
+        display: block;
+        height: 100%;
+        width: 100%;
+      }
+      img {
+        display: block;
+        height: 88px;
+        margin: 0;
+        min-width: 0;
+        object-fit: contain;
+        width: 100%;
+      }
+    }
+    .donor-logo-pair img {
+      width: calc((100% - 12px) / 2);
+    }
+    .donor-logo-grid {
+      @media (max-width: 600px) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  }
+}

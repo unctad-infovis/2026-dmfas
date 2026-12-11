@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "title": "DMFAS Country profiles",
+  "index": "../country-profiles.html",
+  "container": "<div id=\"app-root-2026-dmfas-country-profiles\" class=\"app-root-2026-dmfas\">Loading DMFAS…</div>",
+  "script_type": "module",
+  "js": [
+    "../js/2026-dmfas.country-profiles.min.js"
+  ],
+  "css": [
+    "../css/2026-dmfas.mount-Cgk2bTyr.css",
+    "../css/2026-dmfas.theme-75zP6Zbx.css"
+  ],
+  "thumbnail": "img/thumbnail-country-profiles.jpg",
+  "version": "42"
+}

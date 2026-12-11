@@ -1,0 +1,18 @@
+.app-root-2026-dmfas {
+  /* map */
+
+  .tip {
+    background: #231f20;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 0.8rem;
+    padding: 4px 9px;
+    pointer-events: none;
+    position: absolute;
+    white-space: nowrap;
+    z-index: 4;
+    @media (max-width: 900px) {
+      display: none;
+    }
+  }
+}

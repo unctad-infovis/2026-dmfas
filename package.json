@@ -1,0 +1,41 @@
+{
+  "name": "2026-dmfas",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "vite build",
+    "postbuild": "node scripts/postbuild.js",
+    "release": "npm run build && node scripts/postbuild.js --release",
+    "start": "vite --open",
+    "start_public": "vite --open --host",
+    "preview": "vite preview",
+    "format": "biome format --write src",
+    "lint:fix": "biome check --write src",
+    "login": "az login --service-principal -u $AZURE_USER -p $AZURE_PW --tenant $AZURE_TENANT",
+    "push": "git push origin main && git push github main",
+    "sync-gh-pages": "git subtree push --prefix dist github gh-pages",
+    "sync-prod": "azcopy copy \"dist/*\" \"https://${AZURE_STORAGE_NAME}.blob.core.windows.net/\\$web/${npm_package_name}/\" --include-path 'js;css;assets' --recursive --exclude-pattern '.DS_Store'",
+    "deploy": "npm run release && npm run sync-prod",
+    "test:charts": "node scripts/check-chart-design.mjs",
+    "lint": "biome check src vite.config.js scripts --diagnostic-level=error",
+    "test:security": "node --test scripts/security.test.mjs",
+    "test": "npm run test:security && node scripts/check-drupal-entries.mjs && node scripts/check-unified-map.mjs && node scripts/check-map-entry.mjs && node scripts/check-stories-entry.mjs && node scripts/check-profile-button.mjs && node scripts/check-map-loading.mjs",
+    "test:all": "npm run test:versioning && npm test && node scripts/check-chart-design.mjs && node scripts/check-browser.mjs && node scripts/check-reach-layout.mjs && node scripts/check-results-layout.mjs && node scripts/check-section-reveal.mjs && node scripts/check-story-images.mjs && node scripts/check-donor-logos.mjs && node scripts/check-drupal-styles.mjs",
+    "test:versioning": "node --test scripts/postbuild.test.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.14",
+    "@vitejs/plugin-react": "^6.0.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "terser": "^5.0.0",
+    "vite": "^8.0.10"
+  },
+  "dependencies": {
+    "@unctad-infovis/chart-tools": "file:../../un-init-project/packages/chart-tools",
+    "@unctad-infovis/general-tools": "^1.10.1",
+    "@unctad-infovis/map-tools": "file:../../un-init-project/packages/map-tools",
+    "@unctad-infovis/minisite-tools": "file:../../un-init-project/packages/minisite-tools",
+    "highcharts": "^13.1.1"
+  },
+  "type": "module"
+}

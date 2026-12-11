@@ -1,0 +1,50 @@
+.app-root-2026-dmfas {
+  .challenge-intro {
+    h2 {
+      font-size: clamp(2rem, 3.4vw, 3rem);
+      line-height: var(--un-line-height-smallest);
+      margin: 0;
+    }
+    p {
+      font-size: var(--un-font-size-normal);
+      line-height: 1.55;
+      margin: 0 0 16px;
+    }
+  }
+  .pg-home .hero {
+    position: relative;
+    h1 {
+      color: white;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      line-height: 1.08;
+      margin: 0 0 16px;
+      max-width: 780px;
+    }
+  }
+  /* A consistent left-aligned reading order for section introductions. Section introductions occupy the left two-thirds; section content keeps its full width. */
+  .app [data-page='home'] .challenge-intro {
+    display: block;
+    margin: 12px 0 30px;
+    max-width: 67%;
+    text-align: left;
+    width: 67%;
+    h2 {
+      margin: 0 0 24px;
+    }
+    > div {
+      max-width: 1100px;
+    }
+    p {
+      max-width: 1100px;
+      text-align: left;
+    }
+    > div,
+    p {
+      max-width: 100%;
+    }
+    @media (max-width: 900px) {
+      max-width: 100%;
+      width: 100%;
+    }
+  }
+}

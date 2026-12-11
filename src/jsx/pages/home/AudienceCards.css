@@ -1,0 +1,132 @@
+.app-root-2026-dmfas {
+  .next-step-grid {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 24px;
+    h3 {
+      color: var(--un-color-blue-darkest);
+      font-size: 1.4rem;
+    }
+    p {
+      font-size: 17px;
+      line-height: 1.5;
+    }
+    > div {
+      border-top: 4px solid var(--un-color-blue);
+      padding-top: 20px;
+      &:first-child {
+        border-color: #ed1846;
+      }
+    }
+    @media (max-width: 767px) {
+      grid-template-columns: 1fr;
+    }
+  }
+  .next-steps {
+    .next-step-grid {
+      gap: 32px;
+      > div {
+        background: #fff;
+        padding: 24px;
+        @media (max-width: 600px) {
+          padding: 20px;
+        }
+      }
+      h3 {
+        margin: 0 0 12px;
+      }
+      p {
+        margin-bottom: 20px;
+      }
+    }
+    .sbtn {
+      margin-top: 0;
+    }
+  }
+  .app {
+    #dmfas-take-action {
+      scroll-margin-top: 24px;
+      .next-step-grid > div {
+        align-items: flex-start;
+        display: flex;
+        flex-direction: column;
+        > a {
+          margin-top: auto;
+        }
+      }
+      .action-audience {
+        color: var(--un-color-blue-text-dark);
+        font-size: var(--un-font-size-xxs);
+        font-weight: var(--un-font-weight-bolder);
+        letter-spacing: 0.07em;
+        margin: 0 0 12px;
+        text-transform: uppercase;
+      }
+      .government-contact {
+        margin-top: 16px;
+        .sbtn {
+          margin-top: 0;
+        }
+      }
+    }
+    [data-page='home'] #dmfas-take-action {
+      /* Put stronger debt management within reach: two colour panels */
+      .next-step-grid {
+        gap: 24px;
+        > div {
+          background: var(--un-color-blue-darkest);
+          border: 0;
+          border-radius: 16px;
+          color: #fff;
+          padding: 40px 40px 36px;
+          + div {
+            background: var(--un-color-blue);
+          }
+          @media (max-width: 900px) {
+            padding: 28px;
+          }
+        }
+        h3 {
+          color: #fff;
+          font-size: clamp(1.5rem, 2.2vw, 1.9rem);
+          letter-spacing: -0.01em;
+          line-height: 1.15;
+        }
+        p {
+          color: #fff;
+          max-width: 46ch;
+        }
+      }
+      .action-audience {
+        color: #cfe6f5;
+      }
+      .sbtn,
+      .sbtn.red {
+        background: #fff;
+        color: var(--un-color-blue-darkest);
+      }
+      .sbtn:hover {
+        background: var(--un-color-blue-lightest);
+      }
+    }
+    .government-contact .sbtn {
+      align-items: center;
+      display: inline-flex;
+      gap: 10px;
+    }
+    .contact-email-icon {
+      flex: none;
+      height: 20px;
+      width: 20px;
+    }
+  }
+  .next-step-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .next-step-grid {
+    @media (max-width: 760px) {
+      grid-template-columns: 1fr;
+    }
+  }
+}

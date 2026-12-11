@@ -1,0 +1,93 @@
+.app-root-2026-dmfas .app {
+  /* Country selector from the original design: a grid of flag cards acting as tabs. */
+  .profile-navigation {
+    margin: 24px 0 32px;
+  }
+  .country-tabs {
+    display: grid;
+    gap: 14px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    button {
+      align-items: flex-start;
+      background: #fff;
+      border: 1px solid var(--un-color-blue-light);
+      border-radius: 14px;
+      box-shadow: 0 10px 30px -24px rgba(0, 58, 110, 0.5);
+      color: var(--un-color-blue-darkest);
+      cursor: pointer;
+      display: flex;
+      font: inherit;
+      font-size: var(--un-font-size-xs);
+      font-weight: var(--un-font-weight-bolder);
+      gap: 12px;
+      line-height: var(--un-line-height-normal);
+      margin: 0;
+      min-width: 0;
+      padding: 16px 18px;
+      text-align: left;
+      transition:
+        transform 0.2s,
+        box-shadow 0.2s;
+      white-space: normal;
+      &:hover {
+        box-shadow: 0 18px 40px -24px rgba(0, 58, 110, 0.55);
+        transform: translateY(-2px);
+        @media (prefers-reduced-motion: reduce) {
+          transform: none;
+        }
+      }
+      &[aria-selected='true'] {
+        background: #003a6e linear-gradient(160deg, var(--un-color-blue-text-dark), #003a6e);
+        border-color: transparent;
+        box-shadow: 0 18px 40px -22px rgba(0, 58, 110, 0.7);
+        color: #fff;
+        small {
+          color: rgba(255, 255, 255, 0.8);
+        }
+      }
+      &:focus-visible {
+        outline: 3px solid var(--un-color-red);
+        outline-offset: 3px;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        transition: none;
+      }
+    }
+    .country-flag {
+      border: 1px solid color-mix(in srgb, var(--un-color-blue-darkest) 12%, #fff);
+      border-radius: 4px;
+      display: block;
+      flex: 0 0 auto;
+      height: 24px;
+      margin: 2px 0 0;
+      object-fit: cover;
+      width: 32px;
+    }
+    .country-tab-copy {
+      display: block;
+      min-width: 0;
+      > span {
+        display: block;
+        font-size: var(--un-font-size-xs);
+        font-weight: var(--un-font-weight-bolder);
+        line-height: var(--un-line-height-normal);
+      }
+    }
+    small {
+      color: inherit;
+      display: block;
+      font-size: var(--un-font-size-xxs);
+      font-weight: var(--un-font-weight-normal);
+      line-height: var(--un-line-height-normal);
+      margin-top: 6px;
+    }
+    @media (max-width: 1100px) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .country-tabs {
+    @media (max-width: 520px) {
+      grid-template-columns: 1fr;
+    }
+  }
+}

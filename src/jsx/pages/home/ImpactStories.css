@@ -1,0 +1,217 @@
+.app-root-2026-dmfas {
+  /* stories + TDR-style pull quote */
+  .qcards {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 40px;
+    @media (max-width: 900px) {
+      grid-template-columns: 1fr;
+    }
+  }
+  .app {
+    .photo-credit {
+      color: #5c6670;
+      font-size: 0.8rem;
+      margin-top: 12px;
+    }
+    .story-cards {
+      display: grid;
+      gap: 24px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      margin-top: 28px;
+      @media (max-width: 1100px) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    .story-cards {
+      @media (max-width: 640px) {
+        grid-template-columns: 1fr;
+      }
+    }
+    .story-card {
+      background: #fff;
+      border: 1px solid #d5e2ec;
+      border-top: 6px solid var(--un-color-blue);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+      transition:
+        transform 0.25s ease-out,
+        box-shadow 0.25s ease-out;
+      &:hover {
+        .story-card-photo img {
+          transform: scale(1.04);
+          @media (prefers-reduced-motion: reduce) {
+            transform: none;
+          }
+        }
+        .story-card-link {
+          text-decoration: underline;
+        }
+      }
+      p.story-card-kicker {
+        font-size: 0.75rem;
+        line-height: 1.4;
+      }
+      p.story-card-text {
+        font-size: 0.95rem;
+      }
+      p.story-card-more {
+        font-size: 0.95rem;
+        line-height: var(--un-line-height-normal);
+      }
+    }
+    .story-card-photo {
+      aspect-ratio: 16 / 9;
+      background: #dfe8f1;
+      overflow: hidden;
+      position: relative;
+      img {
+        display: block;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+        width: 100%;
+      }
+      &:after {
+        background: linear-gradient(#001a3300 45%, #001a3340 100%);
+        content: '';
+        inset: 0;
+        pointer-events: none;
+        position: absolute;
+      }
+    }
+    .story-card-body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      gap: 10px;
+      padding: 22px 22px 24px;
+    }
+    .story-card-kicker {
+      color: #c8102e;
+      font-size: 0.75rem;
+      font-weight: var(--un-font-weight-boldest);
+      letter-spacing: 0.06em;
+      margin: 0;
+      text-transform: uppercase;
+    }
+    .story-card-title {
+      align-items: flex-start;
+      color: #1a1a1a;
+      display: flex;
+      font-size: 1.25rem;
+      gap: 10px;
+      line-height: var(--un-line-height-normal);
+      margin: 0;
+      &:before {
+        background: var(--un-color-red, #ed1846);
+        clip-path: polygon(0 0, 45% 0, 100% 50%, 45% 100%, 0 100%, 50% 50%);
+        content: '';
+        flex: none;
+        height: 14px;
+        margin-top: 0.3em;
+        width: 10px;
+      }
+    }
+    .story-card-link {
+      color: inherit;
+      text-decoration: none;
+      &:after {
+        content: '';
+        inset: 0;
+        position: absolute;
+        z-index: 1;
+      }
+      &:focus-visible {
+        outline: none;
+      }
+      &:focus-visible:after {
+        outline: 3px solid var(--un-color-blue-darkest);
+        outline-offset: -3px;
+      }
+    }
+    .story-card-text {
+      color: #3d4650;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin: 0;
+    }
+    .story-card-more {
+      align-items: center;
+      color: var(--un-color-blue-darkest);
+      display: flex;
+      font-size: 0.95rem;
+      font-weight: var(--un-font-weight-bolder);
+      gap: 12px;
+      justify-content: space-between;
+      margin: auto 0 0;
+      padding-top: 8px;
+    }
+    .story-card-icon {
+      align-items: center;
+      background: var(--un-color-blue);
+      border-radius: 50%;
+      color: #fff;
+      display: inline-flex;
+      flex: none;
+      font-size: 1.1rem;
+      height: 40px;
+      justify-content: center;
+      transition:
+        background-color 0.25s ease-out,
+        transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      width: 40px;
+    }
+    .story-card:hover,
+    .story-card:focus-within {
+      box-shadow: 0 14px 30px rgba(0, 40, 80, 0.16);
+      transform: translateY(-4px);
+      @media (prefers-reduced-motion: reduce) {
+        transform: none;
+      }
+    }
+    .story-card,
+    .story-card-photo img,
+    .story-card-icon {
+      @media (prefers-reduced-motion: reduce) {
+        transition: none;
+      }
+    }
+    p.photo-credit {
+      font-size: 0.8rem;
+      margin-top: 12px;
+    }
+    /* Quotes: open, typographic */
+    [data-page='home'] .qcards {
+      gap: 48px;
+      margin-top: 52px;
+      /* Same shared bar-quote presentation as debt hub's pillar headings. */
+      > figure.quote--bar {
+        margin: 0;
+        min-width: 0;
+        blockquote {
+          margin: 0;
+          padding: 0 0 0 24px;
+          &::before {
+            background: var(--un-color-red);
+            bottom: 0;
+            height: auto;
+            top: 0;
+            width: 4px;
+          }
+          .quote {
+            font-size: var(--un-font-size-normal);
+          }
+        }
+      }
+    }
+    .story-card:hover .story-card-icon,
+    .story-card:focus-within .story-card-icon {
+      background: var(--un-color-red-text-dark);
+      transform: translateX(3px);
+    }
+  }
+}

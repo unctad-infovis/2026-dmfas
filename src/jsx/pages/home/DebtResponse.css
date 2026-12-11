@@ -1,0 +1,145 @@
+.app-root-2026-dmfas {
+  .hub-link {
+    align-items: center;
+    display: flex;
+    gap: 40px;
+    > div {
+      flex: 1;
+    }
+    @media (max-width: 767px) {
+      display: block;
+    }
+    .debt-pillars {
+      gap: 24px;
+      margin: 28px 0;
+    }
+    .sbtn {
+      flex: none;
+      margin: 0;
+    }
+  }
+  .debt-pillars {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 24px;
+    div {
+      border-top: 3px solid var(--un-color-blue);
+      padding-top: 14px;
+    }
+    /* Title, link and description rows are shared across a row of columns, so each starts at the same height. */
+    > div {
+      align-content: start;
+      display: grid;
+      grid-row: span 3;
+      grid-template-rows: subgrid;
+    }
+    b,
+    span {
+      display: block;
+    }
+    span {
+      font-size: 1rem;
+      margin-top: 6px;
+    }
+    @media (max-width: 760px) {
+      grid-template-columns: 1fr;
+    }
+  }
+  .hub-link {
+    @media (max-width: 760px) {
+      display: block;
+    }
+  }
+  .debt-pillars {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .debt-pillars {
+    @media (max-width: 750px) {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .debt-pillars {
+    @media (max-width: 480px) {
+      grid-template-columns: 1fr;
+    }
+  }
+  .hub-link {
+    display: block;
+  }
+  .app {
+    .debt-pillars {
+      .debt-route-description {
+        font-size: var(--un-font-size-xs);
+        line-height: var(--un-line-height-normal);
+        margin: 12px 0 0;
+      }
+      a {
+        color: var(--un-color-blue-text-dark);
+        text-decoration: underline;
+      }
+    }
+    [data-page='home'] {
+      /* Section introductions occupy the left two-thirds; section content keeps its full width. */
+      #dmfas-debt-work > .wrap > div > .eyebrow,
+      #dmfas-debt-work > .wrap > div > h2,
+      #dmfas-debt-work > .wrap > div > p {
+        margin-left: 0;
+        margin-right: 0;
+        max-width: 67%;
+        text-align: left;
+        width: 67%;
+        @media (max-width: 900px) {
+          max-width: 100%;
+          width: 100%;
+        }
+      }
+      /* Part of UNCTAD's work on debt: open columns */
+      .debt-pillars {
+        gap: 0;
+        margin: 36px 0;
+        div {
+          border: 0;
+          padding: 4px 28px 4px 0;
+          + div {
+            border-left: 1px solid var(--un-color-blue-light);
+            padding-left: 28px;
+          }
+        }
+        b {
+          align-items: start;
+          color: #231f20;
+          column-gap: 10px;
+          display: grid;
+          font-size: 1.15rem;
+          grid-template-columns: 18px minmax(0, 1fr);
+          line-height: var(--un-line-height-normal);
+          &::before {
+            -webkit-mask: var(--official-chevron) center / contain no-repeat;
+            background: var(--un-color-blue);
+            content: '';
+            display: block;
+            height: 18px;
+            margin: 0.15em 0 0;
+            width: 18px;
+          }
+        }
+        span {
+          margin-top: 10px;
+        }
+        div,
+        div + div {
+          @media (max-width: 900px) {
+            border-left: 0;
+            border-top: 1px solid var(--un-color-blue-light);
+            padding: 16px 0;
+          }
+        }
+      }
+      /* Consistent spacing between primary section headings and their introductions. */
+      .hub-link h2 + .lead {
+        margin-top: 24px;
+      }
+    }
+  }
+}

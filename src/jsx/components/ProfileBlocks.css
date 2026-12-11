@@ -1,0 +1,96 @@
+.app-root-2026-dmfas {
+  .view {
+    /* One date / marker / narrative layout for programme history, country histories and project steps. */
+    .dmfas-timeline {
+      list-style: none;
+      margin: 24px 0;
+      max-width: none;
+      padding: 0;
+      position: relative;
+      > .dmfas-timeline-item {
+        align-items: start;
+        background: none;
+        display: grid;
+        gap: 0 18px;
+        grid-template-columns: 110px 14px minmax(0, 1fr);
+        margin: 0;
+        padding: 0 0 30px;
+        position: relative;
+        @media (max-width: 600px) {
+          gap: 0 12px;
+          grid-template-columns: 76px 12px minmax(0, 1fr);
+        }
+      }
+    }
+    .dmfas-timeline::before,
+    .dmfas-timeline::after {
+      display: none;
+    }
+  }
+  .dmfas-timeline-item::before {
+    display: none;
+  }
+  .dmfas-timeline-item:not(:last-child)::after {
+    background: var(--un-color-blue-light);
+    bottom: -6px;
+    content: '';
+    left: 134px;
+    position: absolute;
+    top: 13px;
+    width: 2px;
+    @media (max-width: 600px) {
+      left: 93px;
+    }
+  }
+  .dmfas-timeline-date {
+    color: #59636c;
+    font-size: 0.9rem;
+    font-weight: var(--un-font-weight-bolder);
+    line-height: 1.45;
+    padding-top: 0;
+    text-align: right;
+    @media (max-width: 600px) {
+      font-size: 0.8rem;
+    }
+  }
+  .dmfas-timeline-dot {
+    background: var(--un-color-blue);
+    border-radius: 50%;
+    display: block;
+    height: 12px;
+    margin: 5px 0 0;
+    position: relative;
+    width: 12px;
+    z-index: 1;
+  }
+  .dmfas-timeline-content {
+    min-width: 0;
+    p {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin: 0 0 10px;
+      @media (max-width: 600px) {
+        font-size: 0.95rem;
+      }
+    }
+    > :last-child {
+      margin-bottom: 0;
+    }
+  }
+  .app .profile-group {
+    padding: 32px 0 0;
+    scroll-margin-top: 150px;
+    + .profile-group {
+      border-top: 1px solid #c9ddea;
+      margin-top: 0;
+    }
+    /* Profile sections share one heading style; chart content retains its existing design. */
+    > h3 {
+      color: #003a6e;
+      padding: 0;
+    }
+    &[id$='-section-overview'] + .profile-group {
+      border-top: 0;
+    }
+  }
+}

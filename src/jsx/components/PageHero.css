@@ -1,0 +1,66 @@
+.app-root-2026-dmfas {
+  .lockup {
+    align-items: stretch;
+    display: flex;
+    gap: 18px;
+    .bar {
+      background: var(--un-color-red);
+      flex: none;
+      width: 7px;
+    }
+    b {
+      display: block;
+      font-size: clamp(3rem, 6.6vw, 4.9rem);
+      font-weight: var(--un-font-weight-boldest);
+      letter-spacing: -0.02em;
+      line-height: 0.95;
+    }
+    span {
+      display: block;
+      font-size: clamp(1.05rem, 1.8vw, 1.4rem);
+      font-weight: 500;
+      line-height: 1.25;
+      margin-top: 10px;
+    }
+  }
+  .lockup-link {
+    color: inherit;
+    text-decoration: none;
+  }
+  /* 300px of banner (content-driven on phones), plus room for the Drupal conference menu, which sits translateY(-100%) over its bottom edge. */
+  .app .hero.dbanner2 {
+    --dmfas-menu-overlap: 30px;
+    align-items: center;
+    box-sizing: border-box;
+    display: flex;
+    height: calc(300px + var(--dmfas-menu-overlap));
+    min-height: 0;
+    padding-bottom: var(--dmfas-menu-overlap);
+    .wrap {
+      box-sizing: border-box;
+      padding-bottom: clamp(20px, 4vw, 80px);
+      padding-top: clamp(20px, 4vw, 80px);
+      width: 100%;
+    }
+    @media (max-width: 500px) {
+      height: auto;
+    }
+    .lockup {
+      /* Same type as the home header: the full name styled like its h1, DMFAS beneath like its acronym. */
+      > span > span {
+        font-size: clamp(2rem, 4vw, 3.2rem);
+        font-weight: var(--un-font-weight-bolder);
+        letter-spacing: normal;
+        line-height: 1.08;
+        margin: 0 0 14px;
+      }
+      b {
+        font-size: 26px;
+        font-weight: var(--un-font-weight-bolder);
+        letter-spacing: normal;
+        line-height: 1.6;
+        margin: 0;
+      }
+    }
+  }
+}

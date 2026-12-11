@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "title": "DMFAS impact stories",
+  "index": "../stories.html",
+  "container": "<div id=\"app-root-2026-dmfas-stories\" class=\"app-root-2026-dmfas\">Loading DMFAS impact stories…</div>",
+  "script_type": "module",
+  "js": [
+    "../js/2026-dmfas.stories.min.js"
+  ],
+  "css": [
+    "../css/2026-dmfas.ImpactStories-B5qQ5ER4.css",
+    "../css/2026-dmfas.theme-75zP6Zbx.css"
+  ],
+  "thumbnail": "img/thumbnail-home.jpg",
+  "version": "9"
+}

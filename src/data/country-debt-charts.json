@@ -1,0 +1,613 @@
+{
+  "zm": {
+    "svgProps": {
+      "aria-labelledby": "dmfas-debt-title-zm dmfas-debt-desc-zm",
+      "role": "img",
+      "viewBox": "0 0 640 310"
+    },
+    "title": "Public debt over time: Zambia",
+    "description": "2020: 140%; 2023: 137%; 2025: 101%; 2026: 82% (projection)",
+    "data": [
+      {
+        "label": "2020",
+        "value": 140,
+        "projected": false
+      },
+      {
+        "label": "2023",
+        "value": 137,
+        "projected": false
+      },
+      {
+        "label": "2025",
+        "value": 101,
+        "projected": false
+      },
+      {
+        "label": "2026",
+        "value": 82,
+        "projected": true
+      }
+    ],
+    "max": 160,
+    "layout": {
+      "baseline": 250,
+      "plotHeight": 195,
+      "startX": 95,
+      "step": 140,
+      "barWidth": 72,
+      "labelOffset": 36,
+      "valueGap": 12,
+      "categoryY": 276
+    },
+    "grid": {
+      "ticks": [
+        0,
+        80,
+        160
+      ],
+      "left": 50,
+      "right": 625,
+      "labelX": 40,
+      "labelOffset": 5,
+      "lineProps": {
+        "stroke": "#cfdee8"
+      },
+      "labelProps": {
+        "fill": "#4b5563",
+        "fontSize": 16,
+        "textAnchor": "end"
+      }
+    },
+    "barProps": {
+      "fill": "#00558f"
+    },
+    "projectionProps": {
+      "fill": "#c7e3ef",
+      "stroke": "#00558f",
+      "strokeDasharray": "5 4",
+      "strokeWidth": 2
+    },
+    "valueProps": {
+      "fill": "#004987",
+      "fontSize": 23,
+      "fontWeight": 700,
+      "textAnchor": "middle"
+    },
+    "categoryProps": {
+      "fill": "#263746",
+      "fontSize": 18,
+      "fontWeight": 700,
+      "textAnchor": "middle"
+    },
+    "projectionLabel": {
+      "text": "Projection",
+      "y": 300,
+      "props": {
+        "fill": "#4b5563",
+        "fontSize": 15,
+        "textAnchor": "middle"
+      }
+    }
+  },
+  "ss": {
+    "svgProps": {
+      "aria-labelledby": "dmfas-debt-title-ss dmfas-debt-desc-ss",
+      "role": "img",
+      "viewBox": "0 0 640 310"
+    },
+    "title": "Public debt over time: South Sudan",
+    "description": "2012: 9%; 2016: 129%; 2025: 64%; 2026: 43% (projection)",
+    "data": [
+      {
+        "label": "2012",
+        "value": 9,
+        "projected": false
+      },
+      {
+        "label": "2016",
+        "value": 129,
+        "projected": false
+      },
+      {
+        "label": "2025",
+        "value": 64,
+        "projected": false
+      },
+      {
+        "label": "2026",
+        "value": 43,
+        "projected": true
+      }
+    ],
+    "max": 160,
+    "layout": {
+      "baseline": 250,
+      "plotHeight": 195,
+      "startX": 95,
+      "step": 140,
+      "barWidth": 72,
+      "labelOffset": 36,
+      "valueGap": 12,
+      "categoryY": 276
+    },
+    "grid": {
+      "ticks": [
+        0,
+        80,
+        160
+      ],
+      "left": 50,
+      "right": 625,
+      "labelX": 40,
+      "labelOffset": 5,
+      "lineProps": {
+        "stroke": "#cfdee8"
+      },
+      "labelProps": {
+        "fill": "#4b5563",
+        "fontSize": 16,
+        "textAnchor": "end"
+      }
+    },
+    "barProps": {
+      "fill": "#00558f"
+    },
+    "projectionProps": {
+      "fill": "#c7e3ef",
+      "stroke": "#00558f",
+      "strokeDasharray": "5 4",
+      "strokeWidth": 2
+    },
+    "valueProps": {
+      "fill": "#004987",
+      "fontSize": 23,
+      "fontWeight": 700,
+      "textAnchor": "middle"
+    },
+    "categoryProps": {
+      "fill": "#263746",
+      "fontSize": 18,
+      "fontWeight": 700,
+      "textAnchor": "middle"
+    },
+    "projectionLabel": {
+      "text": "Projection",
+      "y": 300,
+      "props": {
+        "fill": "#4b5563",
+        "fontSize": 15,
+        "textAnchor": "middle"
+      }
+    }
+  },
+  "rw": {
+    "svgProps": {
+      "aria-labelledby": "dmfas-debt-title-rw dmfas-debt-desc-rw",
+      "role": "img",
+      "viewBox": "0 0 640 310"
+    },
+    "title": "Public debt over time: Rwanda",
+    "description": "2002: 92%; 2008: 19%; 2025: 65%; 2026: 63% (projection)",
+    "data": [
+      {
+        "label": "2002",
+        "value": 92,
+        "projected": false
+      },
+      {
+        "label": "2008",
+        "value": 19,
+        "projected": false
+      },
+      {
+        "label": "2025",
+        "value": 65,
+        "projected": false
+      },
+      {
+        "label": "2026",
+        "value": 63,
+        "projected": true
+      }
+    ],
+    "max": 100,
+    "layout": {
+      "baseline": 250,
+      "plotHeight": 195,
+      "startX": 95,
+      "step": 140,
+      "barWidth": 72,
+      "labelOffset": 36,
+      "valueGap": 12,
+      "categoryY": 276
+    },
+    "grid": {
+      "ticks": [
+        0,
+        50,
+        100
+      ],
+      "left": 50,
+      "right": 625,
+      "labelX": 40,
+      "labelOffset": 5,
+      "lineProps": {
+        "stroke": "#cfdee8"
+      },
+      "labelProps": {
+        "fill": "#4b5563",
+        "fontSize": 16,
+        "textAnchor": "end"
+      }
+    },
+    "barProps": {
+      "fill": "#00558f"
+    },
+    "projectionProps": {
+      "fill": "#c7e3ef",
+      "stroke": "#00558f",
+      "strokeDasharray": "5 4",
+      "strokeWidth": 2
+    },
+    "valueProps": {
+      "fill": "#004987",
+      "fontSize": 23,
+      "fontWeight": 700,
+      "textAnchor": "middle"
+    },
+    "categoryProps": {
+      "fill": "#263746",
+      "fontSize": 18,
+      "fontWeight": 700,
+      "textAnchor": "middle"
+    },
+    "projectionLabel": {
+      "text": "Projection",
+      "y": 300,
+      "props": {
+        "fill": "#4b5563",
+        "fontSize": 15,
+        "textAnchor": "middle"
+      }
+    }
+  },
+  "mr": {
+    "svgProps": {
+      "aria-labelledby": "dmfas-debt-title-mr dmfas-debt-desc-mr",
+      "role": "img",
+      "viewBox": "0 0 640 310"
+    },
+    "title": "Public debt over time: Mauritania",
+    "description": "2005: 71%; 2015: 60%; 2025: 40%; 2026: 38% (projection)",
+    "data": [
+      {
+        "label": "2005",
+        "value": 71,
+        "projected": false
+      },
+      {
+        "label": "2015",
+        "value": 60,
+        "projected": false
+      },
+      {
+        "label": "2025",
+        "value": 40,
+        "projected": false
+      },
+      {
+        "label": "2026",
+        "value": 38,
+        "projected": true
+      }
+    ],
+    "max": 100,
+    "layout": {
+      "baseline": 250,
+      "plotHeight": 195,
+      "startX": 95,
+      "step": 140,
+      "barWidth": 72,
+      "labelOffset": 36,
+      "valueGap": 12,
+      "categoryY": 276
+    },
+    "grid": {
+      "ticks": [
+        0,
+        50,
+        100
+      ],
+      "left": 50,
+      "right": 625,
+      "labelX": 40,
+      "labelOffset": 5,
+      "lineProps": {
+        "stroke": "#cfdee8"
+      },
+      "labelProps": {
+        "fill": "#4b5563",
+        "fontSize": 16,
+        "textAnchor": "end"
+      }
+    },
+    "barProps": {
+      "fill": "#00558f"
+    },
+    "projectionProps": {
+      "fill": "#c7e3ef",
+      "stroke": "#00558f",
+      "strokeDasharray": "5 4",
+      "strokeWidth": 2
+    },
+    "valueProps": {
+      "fill": "#004987",
+      "fontSize": 23,
+      "fontWeight": 700,
+      "textAnchor": "middle"
+    },
+    "categoryProps": {
+      "fill": "#263746",
+      "fontSize": 18,
+      "fontWeight": 700,
+      "textAnchor": "middle"
+    },
+    "projectionLabel": {
+      "text": "Projection",
+      "y": 300,
+      "props": {
+        "fill": "#4b5563",
+        "fontSize": 15,
+        "textAnchor": "middle"
+      }
+    }
+  },
+  "kg": {
+    "svgProps": {
+      "aria-labelledby": "dmfas-debt-title-kg dmfas-debt-desc-kg",
+      "role": "img",
+      "viewBox": "0 0 640 310"
+    },
+    "title": "Public debt over time: Kyrgyz Republic",
+    "description": "2000: 123.3%; 2020: 63.6%; 2023: 42%; 2025: 39.4%",
+    "data": [
+      {
+        "label": "2000",
+        "value": 123.3,
+        "projected": false
+      },
+      {
+        "label": "2020",
+        "value": 63.6,
+        "projected": false
+      },
+      {
+        "label": "2023",
+        "value": 42,
+        "projected": false
+      },
+      {
+        "label": "2025",
+        "value": 39.4,
+        "projected": false
+      }
+    ],
+    "max": 160,
+    "layout": {
+      "baseline": 250,
+      "plotHeight": 195,
+      "startX": 95,
+      "step": 140,
+      "barWidth": 72,
+      "labelOffset": 36,
+      "valueGap": 12,
+      "categoryY": 276
+    },
+    "grid": {
+      "ticks": [
+        0,
+        80,
+        160
+      ],
+      "left": 50,
+      "right": 625,
+      "labelX": 40,
+      "labelOffset": 5,
+      "lineProps": {
+        "stroke": "#cfdee8"
+      },
+      "labelProps": {
+        "fill": "#4b5563",
+        "fontSize": 16,
+        "textAnchor": "end"
+      }
+    },
+    "barProps": {
+      "fill": "#00558f"
+    },
+    "projectionProps": {
+      "fill": "#c7e3ef",
+      "stroke": "#00558f",
+      "strokeDasharray": "5 4",
+      "strokeWidth": 2
+    },
+    "valueProps": {
+      "fill": "#004987",
+      "fontSize": 23,
+      "fontWeight": 700,
+      "textAnchor": "middle"
+    },
+    "categoryProps": {
+      "fill": "#263746",
+      "fontSize": 18,
+      "fontWeight": 700,
+      "textAnchor": "middle"
+    }
+  },
+  "vn": {
+    "svgProps": {
+      "aria-label": "Viet Nam: 2000 25%, 2016 48%, 2025 31%, 2026 28%",
+      "role": "img",
+      "viewBox": "0 0 660 290"
+    },
+    "data": [
+      {
+        "label": "2000",
+        "value": 25,
+        "projected": false
+      },
+      {
+        "label": "2016",
+        "value": 48,
+        "projected": false
+      },
+      {
+        "label": "2025",
+        "value": 31,
+        "projected": false
+      },
+      {
+        "label": "2026",
+        "value": 28,
+        "projected": true
+      }
+    ],
+    "max": 48,
+    "layout": {
+      "baseline": 235,
+      "plotHeight": 150,
+      "startX": 80,
+      "step": 145,
+      "barWidth": 75,
+      "labelOffset": 37,
+      "valueGap": 10,
+      "categoryY": 265
+    },
+    "barProps": {
+      "fill": "#005392"
+    },
+    "projectionProps": {
+      "fill": "#b8ddeb"
+    },
+    "valueProps": {
+      "fontSize": 22,
+      "textAnchor": "middle"
+    },
+    "categoryProps": {
+      "fontSize": 18,
+      "fontWeight": 700,
+      "textAnchor": "middle"
+    }
+  },
+  "ga": {
+    "svgProps": {
+      "aria-label": "Gabon: 2001 81%, 2008 20%, 2025 84%, 2026 84%",
+      "role": "img",
+      "viewBox": "0 0 660 290"
+    },
+    "data": [
+      {
+        "label": "2001",
+        "value": 81,
+        "projected": false
+      },
+      {
+        "label": "2008",
+        "value": 20,
+        "projected": false
+      },
+      {
+        "label": "2025",
+        "value": 84,
+        "projected": false
+      },
+      {
+        "label": "2026",
+        "value": 84,
+        "projected": true
+      }
+    ],
+    "max": 84,
+    "layout": {
+      "baseline": 235,
+      "plotHeight": 150,
+      "startX": 80,
+      "step": 145,
+      "barWidth": 75,
+      "labelOffset": 37,
+      "valueGap": 10,
+      "categoryY": 265
+    },
+    "barProps": {
+      "fill": "#005392"
+    },
+    "projectionProps": {
+      "fill": "#b8ddeb"
+    },
+    "valueProps": {
+      "fontSize": 22,
+      "textAnchor": "middle"
+    },
+    "categoryProps": {
+      "fontSize": 18,
+      "fontWeight": 700,
+      "textAnchor": "middle"
+    }
+  },
+  "ci": {
+    "svgProps": {
+      "aria-label": "Côte d’Ivoire: 2000 74%, 2013 25%, 2025 57%, 2026 58%",
+      "role": "img",
+      "viewBox": "0 0 660 290"
+    },
+    "data": [
+      {
+        "label": "2000",
+        "value": 74,
+        "projected": false
+      },
+      {
+        "label": "2013",
+        "value": 25,
+        "projected": false
+      },
+      {
+        "label": "2025",
+        "value": 57,
+        "projected": false
+      },
+      {
+        "label": "2026",
+        "value": 58,
+        "projected": true
+      }
+    ],
+    "max": 74,
+    "layout": {
+      "baseline": 235,
+      "plotHeight": 150,
+      "startX": 80,
+      "step": 145,
+      "barWidth": 75,
+      "labelOffset": 37,
+      "valueGap": 10,
+      "categoryY": 265
+    },
+    "barProps": {
+      "fill": "#005392"
+    },
+    "projectionProps": {
+      "fill": "#b8ddeb"
+    },
+    "valueProps": {
+      "fontSize": 22,
+      "textAnchor": "middle"
+    },
+    "categoryProps": {
+      "fontSize": 18,
+      "fontWeight": 700,
+      "textAnchor": "middle"
+    }
+  }
+}

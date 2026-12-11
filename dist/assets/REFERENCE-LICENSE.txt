@@ -1,0 +1,23 @@
+Reference: DMFAS_corporate_v6_standout.html, supplied by the project owner.
+Photos, logos, fonts, map artwork and data extracted unchanged from the supplied reference. Their original rights and attribution apply.
+
+Flag artwork: flag-icons 7.6.0
+The MIT License (MIT)
+Copyright (c) 2013 Panayiotis Lipiridis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Story-card images updated from project-owner-supplied files in dmfas-story-photos:
+Zambia: roadside-vegetable-stall-trader-1920x1080.jpg
+South Sudan: south-sudan-woman-portrait-rumbek-1920x1080.jpg
+Rwanda: tea-picker-plantation-ai-generated-1920x1080.jpg (AI-generated illustration)
+Mauritania: mauritania-fishermen-boat-nouakchott-1920x1080.jpg
+Responsive derivatives: 400/800/1200px WebP, 800px JPEG; original 16:9 composition retained. Original rights and attribution apply.
+
+Donor logo updates: supplied by the project owner from dmfas-donor-logos. Germany BMZ and France AFD/MEAE SVGs retained unchanged, including embedded attribution/provenance. EU, Irish Aid, Netherlands MFA and Switzerland SECO PNGs resized with their aspect ratios/transparency retained; lossless WebP and PNG derivatives. Original rights and attribution apply.
+
+Map rendering migrated to Highcharts and @unctad-infovis/map-tools. Boundary and country topology: worldmap-economies-54030.topo.json, reused unchanged from 2026-debt_hub and the shared react-vite-highcharts-map template. Classified border layers and shared territorial-colour resolution replace the mockup SVG artwork. Original rights and attribution apply.

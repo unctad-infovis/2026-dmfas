@@ -1,0 +1,614 @@
+.app-root-2026-dmfas {
+  .funding-home {
+    background: var(--un-color-blue-darkest);
+    color: #fff;
+    h2,
+    .eyebrow {
+      color: #fff;
+    }
+    > .wrap > h2 {
+      margin-top: 16px;
+    }
+    .dmfas-donor-panel > p {
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .funding-comparison {
+      display: block;
+      > .dmfas-donor-panel {
+        margin: 0 0 28px;
+      }
+    }
+  }
+  .dmfas-donor-panel {
+    background: #fff;
+    border-left: 7px solid #ed1846;
+    color: var(--un-color-blue-darkest);
+    padding: 30px;
+    p {
+      font-size: 0.875rem;
+      line-height: 1.5;
+    }
+    @media (max-width: 767px) {
+      padding: 22px;
+    }
+  }
+  .screen-figure {
+    margin: 0;
+    min-width: 0;
+    img {
+      background: white;
+      border: 1px solid #c5d8e5;
+      display: block;
+      height: auto;
+      width: 100%;
+    }
+    figcaption {
+      color: #4b5563;
+      font-size: 0.875rem;
+      line-height: 1.5;
+      margin: 9px 0 16px;
+    }
+  }
+  .rollout-number {
+    border-left: 1px solid var(--un-color-blue-light);
+    padding-left: 24px;
+    strong {
+      display: block;
+      font-size: 4.6rem;
+      font-weight: var(--un-font-weight-boldest);
+      line-height: 1;
+      @media (max-width: 767px) {
+        font-size: 3.5rem;
+      }
+    }
+    &.target strong {
+      color: #c72145;
+    }
+    span {
+      display: block;
+      font-size: var(--un-font-size-xs);
+      line-height: 1.4;
+      margin-top: 12px;
+    }
+    @media (max-width: 767px) {
+      padding-left: 16px;
+    }
+  }
+  .app {
+    #dmfas-support {
+      .strategy-intro {
+        color: #fff;
+        font-size: var(--un-font-size-normal);
+        line-height: 1.5;
+        margin: 22px 0 24px;
+        a {
+          color: #fff;
+          text-decoration: underline;
+        }
+      }
+      .strategy-priority {
+        background: #fff;
+        border-top: 4px solid var(--un-color-blue);
+        color: var(--un-color-blue-darkest);
+        min-width: 0;
+        padding: 24px;
+        h3 {
+          color: var(--un-color-blue-darkest);
+          font-size: var(--un-font-size-xl);
+          line-height: var(--un-line-height-small);
+          margin: 0 0 14px;
+          @media (max-width: 900px) {
+            margin: 0 0 10px;
+          }
+        }
+        p {
+          color: #231f20;
+          font-size: var(--un-font-size-xs);
+          line-height: 1.5;
+          margin: 0;
+        }
+        @media (max-width: 900px) {
+          display: grid;
+          gap: 0 18px;
+          grid-template-columns: 36px minmax(0, 1fr);
+          padding: 22px;
+        }
+      }
+      .priority-number {
+        color: var(--un-color-blue);
+        display: block;
+        font-size: var(--un-font-size-xxxl);
+        font-weight: var(--un-font-weight-boldest);
+        line-height: 1;
+        margin-bottom: 20px;
+        @media (max-width: 900px) {
+          font-size: var(--un-font-size-xxl);
+          margin-bottom: 14px;
+        }
+      }
+      .funding-ways {
+        margin: 0 0 32px;
+        margin-bottom: 34px;
+        > h3 {
+          color: #fff;
+        }
+      }
+      .funding-comparison {
+        margin: 0 0 30px;
+        > .dmfas-donor-panel {
+          margin: 0;
+        }
+      }
+      .funding-next-phase {
+        background: #fff;
+        border-top: 5px solid var(--un-color-red);
+        color: #231f20;
+        margin: 0 0 30px;
+        padding: 28px;
+        .eyebrow {
+          color: var(--un-color-blue-text-dark);
+        }
+        h3 {
+          color: var(--un-color-blue-darkest);
+        }
+        p {
+          font-size: var(--un-font-size-xs);
+          line-height: 1.5;
+          margin: 0 0 16px;
+        }
+        .funding-complexity {
+          font-size: var(--un-font-size-normal);
+        }
+        .sbtn {
+          margin-top: 4px;
+        }
+        figure {
+          margin: 0;
+          /* Stacked below the text, the screenshot keeps the same 28px the other card buttons have below them. */
+          &.phase-v6-screen {
+            @media (max-width: 1100px) {
+              margin-top: 28px;
+            }
+          }
+          img {
+            height: auto;
+            width: 100%;
+          }
+          figcaption {
+            color: var(--un-color-grey-text);
+            font-size: var(--un-font-size-xxs);
+            line-height: 1.4;
+          }
+        }
+        @media (max-width: 600px) {
+          padding: 20px;
+        }
+        &.phase-v6 {
+          border-top: 0;
+          overflow: hidden;
+          padding: 36px 40px 32px;
+          position: relative;
+          @media (max-width: 700px) {
+            padding: 24px 20px;
+          }
+        }
+      }
+      .funding-phase-progress {
+        background: var(--un-color-blue-lightest);
+        display: grid;
+        gap: 24px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin: 26px 0 20px;
+        padding: 24px;
+        .rollout-number {
+          border: 0;
+          min-width: 0;
+          padding: 0 0 0 52px;
+          position: relative;
+          strong {
+            color: var(--un-color-blue-darkest);
+            font-size: var(--un-font-size-xxxxl);
+            line-height: 1;
+            @media (max-width: 600px) {
+              font-size: var(--un-font-size-xxxl);
+            }
+          }
+          &.target strong {
+            color: var(--un-color-red-text-dark);
+          }
+          span {
+            color: var(--un-color-blue-text-dark);
+            font-size: var(--un-font-size-xs);
+            line-height: 1.4;
+            margin-top: 12px;
+            @media (max-width: 600px) {
+              font-size: var(--un-font-size-xxs);
+            }
+          }
+          &::before {
+            background: var(--un-color-blue);
+            content: '';
+            height: 48px;
+            left: 0;
+            mask: var(--dmfas-chevron-mask) no-repeat center / contain;
+            position: absolute;
+            top: 6px;
+            width: 36px;
+            @media (max-width: 600px) {
+              height: 30px;
+              top: 4px;
+              width: 22px;
+            }
+          }
+          &.target::before {
+            background: var(--un-color-red);
+          }
+          @media (max-width: 600px) {
+            padding-left: 32px;
+          }
+        }
+        @media (max-width: 600px) {
+          gap: 18px;
+          padding: 18px;
+        }
+      }
+      .funding-governance {
+        background: var(--un-color-blue-lightest);
+        border-left: 6px solid var(--un-color-blue);
+        color: var(--un-color-blue-darkest);
+        padding: 28px 30px;
+        .eyebrow {
+          color: var(--un-color-blue-text-dark);
+        }
+        p {
+          font-size: var(--un-font-size-normal);
+          line-height: 1.5;
+          margin: 0;
+          max-width: 75ch;
+        }
+        @media (max-width: 600px) {
+          padding: 22px;
+        }
+      }
+      /* An open hierarchy replaces the opening stack of filled panels. */
+      .strategy-priorities {
+        border-bottom: 1px solid color-mix(in srgb, var(--un-color-blue-light) 45%, transparent);
+        display: grid;
+        gap: 28px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        margin: 0 0 30px;
+        padding: 4px 0 30px;
+        @media (max-width: 900px) {
+          gap: 24px;
+          grid-template-columns: 1fr;
+        }
+      }
+      .strategy-priority {
+        background: transparent;
+        border: 0;
+        color: #fff;
+        padding: 0;
+      }
+      .priority-number {
+        color: var(--un-color-blue-light);
+        font-size: var(--un-font-size-xxxl);
+        margin-bottom: 18px;
+      }
+      .strategy-priority h3 {
+        color: #fff;
+        font-size: var(--un-font-size-xl);
+        line-height: var(--un-line-height-small);
+      }
+      .strategy-priority p {
+        color: #fff;
+        max-width: 30ch;
+      }
+      /* Open figures with the shared UNCTAD chevron; no nested pale-blue panel. */
+      .funding-phase-progress {
+        background: transparent;
+        gap: 32px;
+        margin: 0;
+        padding: 0;
+      }
+      .priority-number {
+        @media (max-width: 900px) {
+          font-size: var(--un-font-size-xxl);
+          grid-row: 1 / 3;
+          margin: 0;
+        }
+      }
+      .strategy-priority p {
+        @media (max-width: 900px) {
+          grid-column: 2;
+          max-width: 60ch;
+        }
+      }
+      .funding-phase-progress {
+        @media (max-width: 600px) {
+          gap: 24px;
+        }
+      }
+      .phase-v6::before {
+        background: linear-gradient(90deg, var(--un-color-red) 0 38%, var(--un-color-blue) 38% 100%);
+        content: '';
+        height: 5px;
+        left: 0;
+        position: absolute;
+        right: 0;
+        top: 0;
+      }
+      .phase-v6 figure figcaption {
+        margin-top: 16px;
+      }
+    }
+    .funding-home .dmfas-contact-prompt > strong,
+    .funding-home .dmfas-contact-prompt > a {
+      color: #fff;
+    }
+    [data-page='home'] {
+      .support-chevron-list {
+        display: grid;
+        gap: 20px;
+        list-style: none;
+        margin: 20px 0 26px;
+        max-width: 1000px;
+        padding: 0;
+        > li {
+          padding-left: 30px;
+          position: relative;
+          &::before {
+            -webkit-mask: var(--official-chevron) center / contain no-repeat;
+            background: #fff;
+            content: '';
+            height: 17px;
+            left: 0;
+            position: absolute;
+            top: 4px;
+            width: 17px;
+          }
+        }
+        strong {
+          color: #fff;
+          display: block;
+          font-size: var(--un-font-size-normal);
+          font-weight: var(--un-font-weight-bolder);
+          line-height: 1.4;
+        }
+        p {
+          color: #fff;
+          font-size: var(--un-font-size-xs);
+          line-height: 1.55;
+          margin: 6px 0 0;
+        }
+      }
+      section > .wrap {
+        /* Section introductions occupy the left two-thirds; section content keeps its full width. */
+        > .strategy-intro {
+          margin-left: 0;
+          margin-right: 0;
+          max-width: 67%;
+          text-align: left;
+          width: 67%;
+          @media (max-width: 900px) {
+            max-width: 100%;
+            width: 100%;
+          }
+        }
+        /* Consistent spacing between primary section headings and their introductions. */
+        > h2 + .strategy-intro {
+          margin-top: 24px;
+        }
+      }
+      #dmfas-support {
+        /* Why support DMFAS now */
+        .strategy-priorities {
+          gap: 36px;
+          padding-bottom: 36px;
+        }
+        .strategy-priority {
+          gap: 0 22px;
+          grid-template-columns: auto minmax(0, 1fr);
+          h3 {
+            font-size: 1.35rem;
+          }
+        }
+        .priority-number {
+          color: #7bd3f7;
+          font-size: 4.4rem;
+          font-weight: var(--un-font-weight-boldest);
+          letter-spacing: -0.04em;
+          line-height: 0.85;
+        }
+        .donor-thanks {
+          background: #fff;
+          border: 0;
+          border-radius: 16px;
+          padding: 36px 40px;
+          h3 {
+            color: var(--un-color-blue-darkest);
+            font-size: 1.4rem;
+            margin: 0 0 10px;
+          }
+          p {
+            color: #231f20;
+          }
+          a {
+            color: var(--un-color-blue-text-dark);
+          }
+        }
+        .funding-governance {
+          align-items: center;
+          background: #fff;
+          border: 0;
+          border-radius: 16px;
+          display: grid;
+          gap: 0 48px;
+          grid-template-columns: minmax(0, 1fr) auto;
+          padding: 36px 40px;
+          .eyebrow {
+            grid-column: 1;
+            grid-row: 1;
+          }
+          h3 {
+            grid-column: 1;
+            grid-row: 2;
+          }
+          p {
+            grid-column: 1;
+            grid-row: 3;
+          }
+          .sbtn {
+            grid-column: 2;
+            grid-row: 1 / 4;
+            margin: 0;
+            @media (max-width: 900px) {
+              grid-column: 1;
+              grid-row: 4;
+              justify-self: start;
+              margin-top: 18px;
+            }
+          }
+          @media (max-width: 900px) {
+            grid-template-columns: 1fr;
+          }
+        }
+        .funding-next-phase.phase-v6 {
+          border-radius: 16px;
+        }
+        .funding-next-phase.phase-v6::before {
+          border-radius: 16px 16px 0 0;
+        }
+      }
+    }
+    .funding-support-solo {
+      margin: 8px 0 24px;
+    }
+  }
+  .phase-v6-head {
+    align-items: center;
+    display: grid;
+    gap: 0 40px;
+    grid-template-columns: auto minmax(0, 1fr) minmax(0, 1.3fr);
+    @media (max-width: 1100px) {
+      grid-template-columns: auto minmax(0, 1fr);
+    }
+  }
+  .phase-v6-seven {
+    align-self: start;
+    color: var(--un-color-blue);
+    font-size: clamp(9rem, 15vw, 15rem);
+    font-weight: var(--un-font-weight-boldest);
+    letter-spacing: -0.06em;
+    line-height: 0.78;
+    margin: 0 -10px 0 -8px;
+    /* Decorative; on phones the stacked layout starts straight with the text. */
+    @media (max-width: 700px) {
+      display: none;
+    }
+  }
+  .phase-v6-frame {
+    background: #16263a;
+    border-radius: 12px;
+    box-shadow:
+      0 32px 60px -22px rgba(0, 25, 60, 0.55),
+      0 8px 18px -8px rgba(0, 25, 60, 0.35);
+    padding: 30px 7px 7px;
+    position: relative;
+    transform: perspective(1800px) rotateY(-7deg) rotateX(1.5deg);
+    transform-origin: center;
+    transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+    img {
+      border-radius: 0 0 7px 7px;
+      display: block;
+    }
+    @media (max-width: 1100px) {
+      transform: none;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      transition: none;
+    }
+  }
+  .phase-v6-screen:hover .phase-v6-frame {
+    transform: perspective(1800px) rotateY(-2deg);
+  }
+  .phase-v6-bar {
+    display: flex;
+    gap: 6px;
+    left: 13px;
+    position: absolute;
+    top: 10px;
+    i {
+      background: #56708c;
+      border-radius: 50%;
+      height: 9px;
+      width: 9px;
+    }
+  }
+  /* One divider across the figures and the dots separates the rollout from the software above. */
+  .phase-v6-rollout {
+    align-items: center;
+    border-top: 1px solid var(--un-color-blue-light);
+    display: grid;
+    gap: 6px 48px;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    margin-top: 34px;
+    padding-top: 26px;
+    .funding-phase-progress {
+      border-top: 0;
+      display: flex;
+      gap: 40px;
+      grid-row: 1 / 3;
+      margin-top: 0;
+      padding-top: 0;
+      @media (max-width: 700px) {
+        flex-wrap: wrap;
+        grid-row: auto;
+      }
+    }
+    @media (max-width: 700px) {
+      gap: 20px;
+      grid-template-columns: 1fr;
+      margin-top: 24px;
+      padding-top: 24px;
+    }
+  }
+  .phase-v6-dots {
+    align-self: end;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    i {
+      background: #fff;
+      border: 2px solid #9cc9e6;
+      border-radius: 50%;
+      box-sizing: border-box;
+      height: 24px;
+      width: 24px;
+      &.on {
+        background: var(--un-color-blue);
+        border-color: var(--un-color-blue);
+      }
+      &:nth-child(n + 5) {
+        border-color: var(--un-color-blue-light);
+      }
+    }
+  }
+  .phase-v6-dotnote {
+    align-self: start;
+    color: var(--un-color-grey-text);
+    font-size: 0.78rem;
+    margin: 0;
+  }
+  .phase-v6-screen {
+    @media (max-width: 1100px) {
+      grid-column: 1 / -1;
+    }
+  }
+  .phase-v6-head {
+    @media (max-width: 700px) {
+      grid-template-columns: 1fr;
+    }
+  }
+}

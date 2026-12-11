@@ -1,0 +1,95 @@
+.app-root-2026-dmfas {
+  [data-page='country-profiles'] {
+    .country-profiles-revised {
+      .block-content p,
+      .block-content li {
+        font-size: 1rem;
+        line-height: 1.65;
+      }
+      .srcl {
+        font-size: 0.875rem;
+      }
+    }
+    .institution-list {
+      padding-left: 20px;
+    }
+    .directory-date {
+      color: #4b5563;
+      font-size: 0.9rem;
+    }
+    .country-profile:focus {
+      outline: none;
+    }
+    .country-debt-chart {
+      margin: 0;
+      figcaption {
+        color: var(--un-color-blue-darkest);
+        font-size: 1rem;
+        font-weight: var(--un-font-weight-bolder);
+        line-height: 1.5;
+        margin-bottom: 18px;
+        span {
+          color: #4b5563;
+          font-size: 0.875rem;
+          font-weight: var(--un-font-weight-normal);
+        }
+      }
+      svg {
+        display: block;
+        font-family: var(--font);
+        height: auto;
+        overflow: visible;
+        width: 100%;
+      }
+    }
+    .chart-context {
+      background: #eef5fa;
+      border-left: 4px solid var(--un-color-blue);
+      font-size: 0.95rem;
+      padding: 16px;
+    }
+    .country-coverage {
+      border-collapse: collapse;
+      font-size: 1rem;
+      line-height: 1.5;
+      width: 100%;
+      th,
+      td {
+        border-bottom: 1px solid #cbdde9;
+        padding: 15px 12px;
+        text-align: left;
+        vertical-align: top;
+        @media (max-width: 600px) {
+          padding: 12px 8px;
+        }
+      }
+      thead {
+        background: var(--un-color-blue-darkest);
+        color: white;
+      }
+      tbody th {
+        color: var(--un-color-blue-darkest);
+        font-weight: var(--un-font-weight-bold);
+        width: 39%;
+      }
+      td p {
+        margin: 8px 0 0;
+      }
+      @media (max-width: 600px) {
+        font-size: 0.94rem;
+      }
+    }
+    .country-status {
+      color: var(--un-color-blue-darkest);
+      font-size: 0.9rem;
+      font-weight: var(--un-font-weight-bolder);
+    }
+  }
+  .country-profiles-directory[data-spacing='directory'] {
+    padding-bottom: 0;
+    padding-top: 24px;
+  }
+  .country-profiles-directory[data-spacing='profiles'] {
+    padding-bottom: 0;
+  }
+}
